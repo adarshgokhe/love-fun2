@@ -1,0 +1,54 @@
+body {
+    background-color: #b18a8a; /* Dusty rose color from your screenshots */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+}
+
+.container {
+    text-align: center;
+    width: 100%;
+}
+
+img {
+    width: 200px;
+    height: 200px;
+    object-fit: contain;
+    margin-bottom: 20px;
+    background: white; /* Matches the white square background in screenshots */
+}
+
+h1 {
+    color: #111;
+    font-size: 28px;
+    margin: 5px 0;
+}
+
+p {
+    color: #333;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    position: relative;
+}
+
+button {
+    padding: 10px 30px;
+    font-size: 14px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+#yes-btn { background-color: #ddd; color: #333; }
+#no-btn { background-color: #ddd; color: #333; position: absolute; }
